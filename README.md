@@ -2,6 +2,8 @@
 
 A portfolio-ready Streamlit project that extracts visible content from public webpages using Requests and BeautifulSoup, then lets users explore and export the collected dataset.
 
+Online Dashboard : https://web-scraping-dashboard-5vtnmqzrwojhdvwwkcd485.streamlit.app/
+
 ## Features
 - URL-based single-page scraping
 - Extract page title, headings, paragraphs, hyperlinks and HTML table rows
