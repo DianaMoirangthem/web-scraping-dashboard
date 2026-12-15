@@ -1,0 +1,9 @@
+﻿type,text,url
+Page title,Example Domain,https://example.com
+Heading,Example Domain,https://example.com
+Paragraph,This domain is for use in illustrative examples in documents.,https://example.com
+Link,More information,https://www.iana.org/domains/example
+Heading,Web data collection,https://example.com/demo
+Paragraph,Sample record for demonstrating the WebScope dashboard.,https://example.com/demo
+Link,Documentation,https://www.python.org
+Table row,Product | Category | Price,https://example.com/demo#table-1-row-1
