@@ -82,8 +82,7 @@ web_scraping_dashboard/
     └── config.toml
 ```
 
-## 6. Resume description
-**WebScope — Web Scraping & Analytics Dashboard | Python, BeautifulSoup, Requests, Pandas, Streamlit**
+## 6. WebScope — Web Scraping & Analytics Dashboard | Python, BeautifulSoup, Requests, Pandas, Streamlit
 - Built a Streamlit web application to collect structured content from public webpages using Python Requests and BeautifulSoup.
 - Extracted page titles, headings, paragraphs, hyperlinks and HTML table rows into a Pandas dataset.
 - Developed an interactive dark-themed dashboard with data summaries, visualizations, filtering and CSV export.
